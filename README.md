@@ -20,5 +20,4 @@ The Weather Agent template showcases how to:
 ## Environment Variables
 
 - `LMSTUDIO_API_KEY`: Your LMStudio API key.
-- `LMSTUDIO_BASE_URL`: LMStudio server base URL (default: `http://100.78.95.83:20001/v1`).
 - `MODEL`: Optional model override (defaults to `lmstudio/qwen/qwen3-30b-a3b-2507`).
