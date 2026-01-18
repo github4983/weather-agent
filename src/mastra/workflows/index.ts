@@ -1,10 +1,11 @@
 import { Agent } from '@mastra/core/agent';
 import { createStep, createWorkflow } from '@mastra/core/workflows';
 import { z } from 'zod';
+import { lmstudioModel } from '../model';
 
 const agent = new Agent({
   name: 'Weather Agent',
-  model: process.env.MODEL || 'openai/gpt-4o',
+  model: lmstudioModel,
   instructions: `
         You are a local activities and travel expert who excels at weather-based planning. Analyze the weather data and provide practical activity recommendations.
 

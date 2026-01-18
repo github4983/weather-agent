@@ -9,7 +9,7 @@ The Weather Agent template showcases how to:
 - Create an AI-powered agent using Mastra framework
 - Implement weather-related workflows
 - Handle user queries about weather conditions
-- Integrate with OpenAI's API for natural language processing
+- Integrate with LMStudio for natural language processing
 
 ## Setup
 
@@ -19,4 +19,6 @@ The Weather Agent template showcases how to:
 
 ## Environment Variables
 
-- `OPENAI_API_KEY`: Your OpenAI API key. [https://platform.openai.com/api-keys](https://platform.openai.com/api-keys)
+- `LMSTUDIO_API_KEY`: Your LMStudio API key.
+- `LMSTUDIO_BASE_URL`: LMStudio server base URL (default: `http://100.78.95.83:20001/v1`).
+- `MODEL`: Optional model override (defaults to `lmstudio/qwen/qwen3-30b-a3b-2507`).

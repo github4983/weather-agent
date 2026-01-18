@@ -1,5 +1,6 @@
 import { Agent } from '@mastra/core/agent';
 import { weatherTool } from '../tools';
+import { lmstudioModel } from '../model';
 
 export const weatherAgent = new Agent({
   name: 'Weather Agent',
@@ -15,6 +16,6 @@ export const weatherAgent = new Agent({
 
       Use the weatherTool to fetch current weather data.
 `,
-  model: process.env.MODEL || 'openai/gpt-4o',
+  model: lmstudioModel,
   tools: { weatherTool },
 });
